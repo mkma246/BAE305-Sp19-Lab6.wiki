@@ -32,7 +32,7 @@ The goal of this lab was to familiarize our team members with Arduino coding, ac
 3. Create a program that will read these sensors and display both values in sperate columns in the serial monitor of Arduino. 
 4. Modify the code so that an "X" appears when the sensor is over tape and an "O" if the sensor is over the tile. 
 
-###Part 2
+### Part 2
 1. Modify the code you wrote in Part 1 to power the RedBot's motion forward at three different speeds. Call these speeds _slow, medium and fast_. 
 2. Record the time it takes the RedBot to travel ten feet at each speed
 3. Modify the code so that the RedBot drives in a square 
@@ -246,3 +246,12 @@ The goal of this lab was to familiarize our team members with Arduino coding, ac
 `}`
 
 ## Discussion Questions
+**What is your cutoff value to distinguish between tape and no tape?**
+A sensor value of 4.5 is our distinguishable voltage, as evident by our recorded values from Part 1 below.
+![](https://github.com/mkma246/BAE305-Sp19-Lab6/blob/master/Screen%20Shot%202019-02-21%20at%203.46.26%20PM.png?raw=true)
+
+**What is the minimum output for the robot to move forward?**
+For our robot, the minimum output for forward motion was about 75-80. Below that the robot would not move more than a few inches before stopping. 
+
+## Problems
+In some of our code, PWMA and PWMB are unequal values. Making these different not only assists in changing the direction of our RedBot, but we discovered it was necessary for forward motion, as our RedBot tended to pull slightly to the right. 
