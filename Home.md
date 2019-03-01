@@ -248,6 +248,7 @@ The goal of this lab was to familiarize our team members with Arduino coding, ac
 ## Discussion Questions
 **What is your cutoff value to distinguish between tape and no tape?**
 A sensor value of 4.5 is our distinguishable voltage, as evident by our recorded values from Part 1 below.
+
 ![](https://github.com/mkma246/BAE305-Sp19-Lab6/blob/master/Screen%20Shot%202019-02-21%20at%203.46.26%20PM.png?raw=true)
 
 **What is the minimum output for the robot to move forward?**
